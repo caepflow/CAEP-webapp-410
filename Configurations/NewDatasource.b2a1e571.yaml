@@ -1,11 +1,26 @@
 id: b2a1e571-a224-4c72-8d5e-6ae3180a1334
 type: datasource
-name: NewDatasource
-description: NewDatasource description
+name: InvoicesProductsDetails
+description: InvoicesProductsDetails description
 mode: ReadWrite
 rootEntity: Invoice
 includeAllFields: false
-allowPersistence: false
+allowPersistence: true
 fields:
+  - name: invoiceRows
+    includeAllFields: false
+    allowPersistence: true
+    fields:
+      - name: product
+        includeAllFields: false
+        allowPersistence: true
+        fields:
+          - name: type
+          - name: name
+  - name: invoiceDate
+  - name: totalAmount
   - name: Id
-pageSize: 25
+pageSize: 20
+sort:
+  - field: Id
+    direction: Ascending
