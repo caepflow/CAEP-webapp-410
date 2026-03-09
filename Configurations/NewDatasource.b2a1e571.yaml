@@ -1,0 +1,11 @@
+id: b2a1e571-a224-4c72-8d5e-6ae3180a1334
+type: datasource
+name: NewDatasource
+description: NewDatasource description
+mode: ReadWrite
+rootEntity: Invoice
+includeAllFields: false
+allowPersistence: false
+fields:
+  - name: Id
+pageSize: 25
