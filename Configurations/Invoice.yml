@@ -1,0 +1,46 @@
+id: 86defaa6-2565-4c62-addb-424926e39a53
+type: entity
+annotations:
+- namespace: c4modeler
+  name: position
+  value:
+    0e18f35f-14e0-426a-b1a1-60f559e44268:
+      x: 511.75
+      y: 268.20170974731445
+entityType: domain
+fields:
+- name: invoiceDate
+  type: string
+  description: Description for invoiceDate
+  isPublic: true
+  enumerable: true
+  annotations: []
+- name: totalAmount
+  type: integer
+  description: Description for totalAmount
+  isPublic: true
+  enumerable: true
+  annotations: []
+- name: description
+  type: string
+  description: Description for description
+  isPublic: true
+  enumerable: true
+  annotations: []
+- name: invoiceRows
+  type: InvoiceRow
+  description: Description for invoiceRows
+  isPublic: true
+  enumerable: true
+  annotations: []
+  isArray: true
+name: Invoice
+description: Description for NewEntity
+useRepository: true
+associations:
+- target:
+    entity: 5bf179d2-421e-42de-aef9-5609a1d04767
+    foreignKey: invoiceId
+  type: associate
+  multiplicity: one-to-many
+  navigation: invoiceRows

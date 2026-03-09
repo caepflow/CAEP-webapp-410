@@ -1,0 +1,11 @@
+id: 005bf31c-9025-4c56-957c-e23590eaa6b3
+type: state
+annotations:
+- namespace: c4modeler
+  name: position
+  value:
+    f8ca04c7-e45d-4eee-8d45-7974be6da11e:
+      x: 87.5
+      y: 175
+name: browse
+description: Description for new-state

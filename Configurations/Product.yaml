@@ -1,0 +1,48 @@
+id: df1bcdca-154e-4760-bb44-cc08330666ac
+type: entity
+annotations:
+- namespace: c4modeler
+  name: position
+  value:
+    86abae3d-6e3a-45da-95ad-a68e9b8a76df:
+      x: 137.5
+      y: 67.5
+entityType: domain
+name: Product
+fields:
+- type: string
+  description: New Field
+  isPublic: true
+  enumerable: true
+  name: name
+- type: ProductType
+  description: New Field
+  isPublic: true
+  enumerable: true
+  name: type
+- name: description
+  type: string
+  description: Description for description
+  isPublic: true
+  enumerable: true
+  annotations: []
+- name: suggestedPrice
+  type: float
+  description: Description for suggestedPrice
+  isPublic: true
+  enumerable: true
+  annotations: []
+- name: availableItems
+  type: integer
+  description: Description for availableItems
+  isPublic: true
+  enumerable: true
+  annotations: []
+description: Entity
+associations:
+- target:
+    entity: 5bf179d2-421e-42de-aef9-5609a1d04767
+    navigation: product
+    foreignKey: productId
+  type: associate
+  multiplicity: one-to-many

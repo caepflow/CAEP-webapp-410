@@ -1,0 +1,38 @@
+id: 5bf179d2-421e-42de-aef9-5609a1d04767
+type: entity
+annotations:
+- namespace: c4modeler
+  name: position
+  value:
+    86abae3d-6e3a-45da-95ad-a68e9b8a76df:
+      x: 137.75
+      y: 267.30113983154297
+entityType: domain
+fields:
+- name: quantity
+  type: integer
+  description: Description for quantity
+  isPublic: true
+  enumerable: true
+  annotations: []
+- name: productId
+  type: uuid
+  description: Description for productId
+  isPublic: true
+  enumerable: true
+  annotations: []
+- name: product
+  type: Product
+  description: Description for product
+  isPublic: true
+  enumerable: true
+  annotations: []
+- name: invoiceId
+  type: uuid
+  description: Description for invoiceId
+  isPublic: true
+  enumerable: true
+  annotations: []
+name: InvoiceRow
+description: Description for NewEntity
+useRepository: true

@@ -1,0 +1,22 @@
+id: 29c83126-453d-49fa-9470-907d4658236d
+type: entity
+annotations:
+- namespace: c4modeler
+  name: position
+  value:
+    86abae3d-6e3a-45da-95ad-a68e9b8a76df:
+      x: 512.5
+      y: 67.5
+entityType: enum
+name: ProductType
+enumeratorList:
+- name: Fish
+  description: Description for Fish
+  annotations: []
+- name: Meat
+  description: Description for Meat
+  annotations: []
+- name: Vegetables
+  description: Description for Vegetables
+  annotations: []
+description: Enum example

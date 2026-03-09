@@ -1,0 +1,32 @@
+id: 48722632-29f1-4b29-b12d-56654e2d2de0
+type: datasource
+name: InvoiceDatasource
+description: Datasource for managing Invoice
+rootEntity: Invoice
+mode: ReadWrite
+includeAllFields: true
+allowPersistence: true
+sort:
+- field: invoiceDate
+  direction: Ascending
+- field: description
+  direction: Descending
+pageSize: 25
+fields:
+- name: invoiceRows
+  type: InvoiceRowEntity
+  isArray: true
+  isOptional: true
+  includeAllFields: true
+  allowPersistence: true
+  fields:
+  - name: product
+    type: ProductEntity
+    isArray: false
+    includeAllFields: false
+    isOptional: true
+    fields:
+    - name: name
+    - name: description
+    - name: suggestedPrice
+    - name: availableItems

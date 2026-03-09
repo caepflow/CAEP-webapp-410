@@ -1,0 +1,20 @@
+id: 86abae3d-6e3a-45da-95ad-a68e9b8a76df
+type: data
+annotations:
+- namespace: c4modeler
+  name: position
+  value:
+    0f2258ad-97c5-418b-a053-c0326393ada7:
+      x: 421.5
+      y: 422
+name: NewData
+description: Data layer
+children:
+- id: df1bcdca-154e-4760-bb44-cc08330666ac
+  type: entity
+- id: 29c83126-453d-49fa-9470-907d4658236d
+  type: entity
+- id: 5bf179d2-421e-42de-aef9-5609a1d04767
+  type: entity
+- id: 86defaa6-2565-4c62-addb-424926e39a53
+  type: entity
